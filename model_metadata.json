@@ -1,0 +1,126 @@
+{
+  "selected_model": "Logistic Regression",
+  "features": [
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "categorical_options": {
+    "Partner": [
+      "No",
+      "Yes"
+    ],
+    "Dependents": [
+      "No",
+      "Yes"
+    ],
+    "PhoneService": [
+      "No",
+      "Yes"
+    ],
+    "MultipleLines": [
+      "No",
+      "No phone service",
+      "Yes"
+    ],
+    "InternetService": [
+      "DSL",
+      "Fiber optic",
+      "No"
+    ],
+    "OnlineSecurity": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "OnlineBackup": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "DeviceProtection": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "TechSupport": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "StreamingTV": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "StreamingMovies": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "Contract": [
+      "Month-to-month",
+      "One year",
+      "Two year"
+    ],
+    "PaperlessBilling": [
+      "No",
+      "Yes"
+    ],
+    "PaymentMethod": [
+      "Bank transfer (automatic)",
+      "Credit card (automatic)",
+      "Electronic check",
+      "Mailed check"
+    ]
+  },
+  "numeric_defaults": {
+    "tenure": 29.0,
+    "MonthlyCharges": 70.35,
+    "TotalCharges": 1394.55
+  },
+  "metrics": [
+    {
+      "Model": "Logistic Regression",
+      "CV F1": 0.600942824012131,
+      "Accuracy": 0.8019872249822569,
+      "Precision": 0.6498422712933754,
+      "Recall": 0.5508021390374331,
+      "F1": 0.5962373371924746,
+      "ROC-AUC": 0.8408483815133431
+    },
+    {
+      "Model": "Decision Tree",
+      "CV F1": 0.587118668933115,
+      "Accuracy": 0.7955997161107168,
+      "Precision": 0.6405228758169934,
+      "Recall": 0.5240641711229946,
+      "F1": 0.5764705882352941,
+      "ROC-AUC": 0.8294931411299697
+    },
+    {
+      "Model": "Random Forest",
+      "CV F1": 0.5665291958769963,
+      "Accuracy": 0.8026969481902059,
+      "Precision": 0.6751824817518248,
+      "Recall": 0.4946524064171123,
+      "F1": 0.5709876543209876,
+      "ROC-AUC": 0.8416905629181843
+    }
+  ],
+  "sklearn_version": "1.8.0"
+}
